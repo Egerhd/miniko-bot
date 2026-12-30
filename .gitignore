@@ -1,0 +1,21 @@
+# Секреты и локальные данные — никогда не коммитить
+.env
+data/
+logs/
+*.sqlite3
+*.sqlite3-*
+*.db
+*.log
+
+# Виртуальное окружение и кэш Python
+.venv/
+__pycache__/
+*.pyc
+
+# Архивы, резервные копии и служебные файлы
+*.zip
+backups/
+*.pid
+stop.flag
+.DS_Store
+Thumbs.db

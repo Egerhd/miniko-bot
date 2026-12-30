@@ -1,0 +1,4 @@
+# Единые переводы строк: в коде и документации LF, в Windows-скриптах CRLF.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.vbs text eol=crlf
